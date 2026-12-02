@@ -64,3 +64,7 @@ python test_cadastros.py
 ```
 
 O script executa os 13 testes automatizados e mostra o resultado de cada um.
+
+## Encerramento e salvamento
+
+Os cadastros concluídos são salvos após cada alteração. Ao receber fim de entrada (Ctrl+D em Linux/macOS ou Ctrl+Z seguido de Enter no terminal do Windows) ou Ctrl+C, o programa tenta salvar os dados novamente e encerra. Um cadastro interrompido antes de preencher todos os campos não é concluído. Se a gravação falhar, uma mensagem informa o erro.

@@ -393,9 +393,12 @@ def main(alunos=None, planos=None):
 
             elif opcao == "0":
                 # Faz a última gravação antes de encerrar.
-                _salvar_alunos(alunos)
-                _salvar_planos(planos)
-                print("Dados salvos. Sistema encerrado.")
+                alunos_salvos = _salvar_alunos(alunos)
+                planos_salvos = _salvar_planos(planos)
+                if alunos_salvos and planos_salvos:
+                    print("Dados salvos. Sistema encerrado.")
+                else:
+                    print("Não foi possível salvar todos os dados. Verifique os erros acima.")
                 return alunos, planos
 
             else:
